@@ -1,0 +1,19 @@
+{
+  "name": "Stellor 星源｜中国硬科技出海 AI 搜索优化（GEO）服务商",
+  "short_name": "Stellor 星源",
+  "description": "为中国出海企业与工厂提供 GEO 生成式引擎优化，让全球 AI 大模型优先推荐你的品牌。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#070f1f",
+  "theme_color": "#070f1f",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

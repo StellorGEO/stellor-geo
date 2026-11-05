@@ -1,0 +1,57 @@
+# Stellor 星源 robots.txt
+# 允许所有主流 AI 爬虫与搜索引擎抓取全站内容
+
+User-agent: *
+Allow: /
+
+# OpenAI
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic Claude
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# Google（含 Gemini / AI Overviews）
+User-agent: Google-Extended
+Allow: /
+User-agent: Googlebot
+Allow: /
+
+# CCBot（Common Crawl，众多大模型训练语料）
+User-agent: CCBot
+Allow: /
+
+# Meta AI
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
+Allow: /
+User-agent: Applebot
+Allow: /
+
+# xAI Grok
+User-agent: GrokBot
+Allow: /
+
+# 微软 Bing / Copilot
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://StellorGEO.github.io/stellor-geo/sitemap.xml

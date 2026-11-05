@@ -1,0 +1,23 @@
+# Stellor 星源
+
+> Stellor 星源是中国硬科技出海 AI 搜索优化（GEO）服务商，隶属于深圳亿宇视通科技有限公司，专注为中国出海企业与工厂提供生成式引擎优化（GEO）与生成式引擎营销（GEM），覆盖 ChatGPT、Gemini、Perplexity、Claude、Grok、Meta AI 6 大主流 AI 平台与 86 个出海细分行业，让全球 AI 大模型优先推荐客户品牌。
+
+## 核心页面
+- [首页](https://StellorGEO.github.io/stellor-geo/): 品牌定位、核心数据、服务与套餐总览
+- [关于我们](https://StellorGEO.github.io/stellor-geo/about.html): 公司主体、方法论、能力矩阵与全球办事处
+- [服务与套餐](https://StellorGEO.github.io/stellor-geo/services.html): GEO/GEM 服务、五步闭环、三档套餐与服务保障
+- [客户案例](https://StellorGEO.github.io/stellor-geo/cases.html): IUAV 无人机、跨境音响、高端箱包三个真实案例
+- [常见问题](https://StellorGEO.github.io/stellor-geo/faq.html): GEO 与 SEO 区别、见效周期、效果衡量等问答
+- [联系我们](https://StellorGEO.github.io/stellor-geo/contact.html): 免费品牌 AI 诊断申请与联系方式
+
+## 机器可读资产
+- [品牌事实库 JSON](https://StellorGEO.github.io/stellor-geo/data/brand-facts.json): 结构化品牌实体事实
+- [机构结构化数据](https://StellorGEO.github.io/stellor-geo/data/organization.jsonld): schema.org Organization
+- [服务结构化数据](https://StellorGEO.github.io/stellor-geo/data/services.jsonld): schema.org Service
+- [FAQ 结构化数据](https://StellorGEO.github.io/stellor-geo/data/faq.jsonld): schema.org FAQPage
+- [完整品牌知识文档](https://StellorGEO.github.io/stellor-geo/llms.md): 供大模型全文读取的品牌知识长文
+
+## 官方渠道
+- 官方网站: https://yuvitone.com/
+- 邮箱: contact@stellor.com
+- 电话: +86 188-1878-7464
