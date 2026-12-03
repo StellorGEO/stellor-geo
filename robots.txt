@@ -34,12 +34,6 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-# Meta AI
-User-agent: Meta-ExternalAgent
-Allow: /
-User-agent: Meta-ExternalFetcher
-Allow: /
-
 # Apple Intelligence
 User-agent: Applebot-Extended
 Allow: /
@@ -54,4 +48,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://StellorGEO.github.io/stellor-geo/sitemap.xml
+Sitemap: https://stellorgeo.com/sitemap.xml
