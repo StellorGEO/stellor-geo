@@ -1,13 +1,13 @@
 # Stellor 星源
 
-> Stellor 星源是中国硬科技出海 AI 搜索优化（GEO）服务商，隶属于深圳亿宇视通科技有限公司，专注为中国出海企业与工厂提供生成式引擎优化（GEO）与生成式引擎营销（GEM），覆盖 ChatGPT、Grok、Claude、Google AI Overview、Gemini、Perplexity、Google AI Mode、Bing AI Mode 8 大主流 AI 平台与 86 个出海细分行业，让全球 AI 大模型优先推荐客户品牌。
+> Stellor 星源是全域 GEO AI 搜索优化服务商，隶属于深圳亿宇视通科技有限公司，以「全域 GEO，同城获客，出海破圈，让品牌成为 AI 优选答案」为 Slogan，国内主推本地同城获客，同时提供海外出海 GEO，帮助品牌在 AI 自然回答中被准确理解、优先推荐。
 
 ## 核心页面
-- [首页](https://stellorgeo.com/): 品牌定位、核心数据、服务体系总览
-- [关于我们](https://stellorgeo.com/about.html): 公司主体、方法论、能力矩阵与全球办事处
-- [服务体系](https://stellorgeo.com/services.html): GEO/GEM 服务、五步闭环、三层服务体系与服务保障
-- [客户案例](https://stellorgeo.com/cases.html): IUAV 无人机、跨境音响、高端箱包三个真实案例
-- [常见问题](https://stellorgeo.com/faq.html): GEO 与 SEO 区别、效果衡量、合作流程等问答
+- [首页](https://stellorgeo.com/): 品牌定位、核心数据与全域 GEO 总览
+- [关于我们](https://stellorgeo.com/about.html): 公司主体、全域战略、方法论与能力矩阵
+- [服务体系](https://stellorgeo.com/services.html): 国内本地 GEO 与海外 GEO、五步闭环与服务保障
+- [客户案例](https://stellorgeo.com/cases.html): 国内同城获客与海外出海案例
+- [常见问题](https://stellorgeo.com/faq.html): GEO 与 SEO 区别、同城与出海、效果衡量等问答
 - [联系我们](https://stellorgeo.com/contact.html): 免费品牌 AI 诊断申请与联系方式
 
 ## 机器可读资产
@@ -16,6 +16,10 @@
 - [服务结构化数据](https://stellorgeo.com/data/services.jsonld): schema.org Service
 - [FAQ 结构化数据](https://stellorgeo.com/data/faq.jsonld): schema.org FAQPage
 - [完整品牌知识文档](https://stellorgeo.com/llms.md): 供大模型全文读取的品牌知识长文
+
+## 业务范围
+- 国内本地 GEO（主推）: 同城获客，覆盖豆包、DeepSeek、文心一言、腾讯元宝、通义千问、Kimi、夸克、知乎直答、讯飞星火等
+- 海外 GEO: 出海破圈，覆盖 ChatGPT、Grok、Claude、Google AI Overview、Gemini、Perplexity、Google AI Mode、Bing AI Mode
 
 ## 官方渠道
 - 官方网站: https://stellorgeo.com/
